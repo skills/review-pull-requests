@@ -36,7 +36,7 @@ The **Add a suggestion** feature is a button in the comment text editor. It inse
 
 1. In the pull request navigation, select the **Conversation** tab.
 
-1. Scroll down and click the **Commit suggestion** button to open a commit message form.
+1. Scroll down and click the **Apply suggestion** button to open a commit message form.
 
 1. Edit the commit message to the below text and click the **Commit changes** button.
 
