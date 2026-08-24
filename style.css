@@ -1,0 +1,254 @@
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#f5f7fb;
+
+    font-family:
+    system-ui,
+    sans-serif;
+
+}
+
+
+
+.game-container{
+
+    text-align:center;
+
+}
+
+
+
+h1{
+
+    font-size:48px;
+
+}
+
+
+
+#turn{
+
+    margin:20px;
+
+}
+
+
+
+.board{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,80px);
+
+    gap:15px;
+
+    justify-content:center;
+
+}
+
+
+
+.cell{
+
+
+    width:80px;
+    height:80px;
+
+
+    background:white;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+    0 8px 15px
+    rgba(0,0,0,0.15);
+
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    font-size:45px;
+
+
+    cursor:pointer;
+
+
+    transition:
+    transform .2s,
+    background .2s;
+
+}
+
+
+
+.cell:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.cell:active{
+
+    transform:scale(.90);
+
+}
+
+
+
+.symbol{
+
+    animation:
+    appear .3s;
+
+}
+
+
+
+@keyframes appear{
+
+
+from{
+
+transform:scale(0);
+
+}
+
+
+to{
+
+transform:scale(1);
+
+}
+
+
+}
+
+
+
+
+.score{
+
+
+margin-top:25px;
+
+
+font-size:25px;
+
+
+display:flex;
+
+gap:40px;
+
+justify-content:center;
+
+
+}
+
+
+
+.buttons{
+
+    margin-top:30px;
+
+    display:none;
+
+    gap:20px;
+
+    justify-content:center;
+
+}
+
+
+
+button{
+
+
+padding:
+12px 25px;
+
+
+border:none;
+
+
+border-radius:12px;
+
+
+font-size:20px;
+
+
+background:#2563eb;
+
+
+color:white;
+
+
+cursor:pointer;
+
+
+transition:.2s;
+
+
+}
+
+
+
+button:hover{
+
+
+transform:scale(1.08);
+
+background:#1d4ed8;
+
+
+}
+
+
+
+#continue{
+
+background:#16a34a;
+
+}
+
+
+#continue:hover{
+
+background:#15803d;
+
+}
+
+
+.win{
+
+background:#86efac;
+
+}
+
+
+.lose{
+
+background:#fca5a5;
+
+}
