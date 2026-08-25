@@ -7,7 +7,7 @@ While reviewing, it is very common to find simple changes that are easier to imp
 
 ### 📖 Theory: Suggested changes
 
-The **Add a suggestion** feature is a button in the comment text editor. It inserts a specially formatted code block. Instead of only showing a comment, GitHub will also provide a **Commit suggestion** button. This allows the author to accept the suggestion and commit it with the push of a button. No need to open a code editor! Nice!
+The **Add a suggestion** feature is a button in the comment text editor. It inserts a specially formatted code block. Instead of only showing a comment, GitHub will also provide an **Apply suggestion** button. This allows the author to accept the suggestion and commit it with the push of a button. No need to open a code editor! Nice!
 
 ### ⌨️ Activity: Suggest changes
 
@@ -36,7 +36,7 @@ The **Add a suggestion** feature is a button in the comment text editor. It inse
 
 1. In the pull request navigation, select the **Conversation** tab.
 
-1. Scroll down and click the **Commit suggestion** button to open a commit message form.
+1. Scroll down and click the **Apply suggestion** button to open a commit message form.
 
 1. Edit the commit message to the below text and click the **Commit changes** button.
 
